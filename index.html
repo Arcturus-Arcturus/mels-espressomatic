@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Melina Holmes Final</title>
+        <link rel="stylesheet" href="final.css">    
+    </head>
+
+    <body onload="resetOrder()">
+        <div class="flex center">
+            <image src="espresso_machine.png" class="headIcon"></image>
+            <div>
+                <h1>Mel's Espressomatic</h1>
+                <h2>Are you ready to brew?</h2>
+            </div>
+        </div>
+        
+        
+
+        <h3>Choose Your Drink</h3>
+        <div id="drink" class="flex center optionSet">
+            <button id="latte" class="option" onclick="setDrink(1)">
+                <image src="latte_icon.png" class="icon"></image>
+            </button>
+            <button id="cappuccino" class="option" onclick="setDrink(2)">
+                <image src="cappuccino_icon.png" class="icon"></image>
+            </button>
+            <button id="dry_cappuccino" class="option" onclick="setDrink(3)">
+                <image src="dry_cappuccino_icon.png" class="icon"></image>
+            </button>
+            <button id="americano" class="option" onclick="setDrink(4)">
+                <image src="americano_icon.png" class="icon"></image>
+            </button>
+            <button id="espresso" class="option" onclick="setDrink(5)">
+                <image src="espresso_icon.png" class="icon"></image>
+            </button>
+            <button id="cortado" class="option" onclick="setDrink(6)">
+                <image src="cortado_icon.png" class="icon"></image>
+            </button>
+        </div>
+
+        <h3>Choose Your Milk</h3>
+        <div id="milk" class="flex center optionSet">
+            <button id="whole" class="option" onclick="setMilk(1)">
+                <image src="whole_icon.png" class="icon"></image>
+            </button>
+            <button id="oat" class="option" onclick="setMilk(2)">
+                <image src="oat_icon.png" class="icon"></image>
+            </button>
+            <button id="almond" class="option" onclick="setMilk(3)">
+                <image src="almond_icon.png" class="icon"></image>
+            </button>
+            <button id="soy" class="option" onclick="setMilk(4)">
+                <image src="soy_icon.png" class="icon"></image>
+            </button>
+        </div>
+
+        <h3>Choose Your Roast</h3>
+        <div id="roast" class="flex center optionSet">
+            <button id="light" class="option" onclick="setRoast(1)">
+                <image src="light_icon.png" class="icon"></image>
+            </button>
+            <button id="medium" class="option" onclick="setRoast(2)">
+                <image src="medium_icon.png" class="icon"></image>
+            </button>
+            <button id="dark" class="option" onclick="setRoast(3)">
+                <image src="dark_icon.png" class="icon"></image>
+            </button>
+        </div>
+
+        <h3 id="selectionMessage">Please select a drink, milk, and roast</h3>
+
+        <div class="flex center">
+            <button id="brew" class="flex center" onclick="brewCoffee()"></button>
+        </div>
+
+        <footer>
+            <p>Copyright 2005 Melina Holmes</p>
+            <p>Art By Melina Holmes</p>
+        </footer>
+
+        <script src="final.js"></script>
+    </body>
+</html>
