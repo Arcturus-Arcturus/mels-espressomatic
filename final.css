@@ -1,0 +1,121 @@
+body {
+    background-color: #ffcc8a;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #125b69
+}
+
+footer {
+    text-align: center;
+}
+
+h1 {
+    text-align: left;
+}
+
+h2 {
+    text-align: left;
+}
+
+h3 {
+    text-align: center;
+}
+
+button {
+    border: none;
+    background-color: transparent;
+}
+
+.flex {
+    display: flex;
+}
+
+.center {
+    justify-content: center;
+}
+
+.relative {
+    position: relative;
+}
+
+.absolute {
+    position: absolute;
+}
+
+.option {
+    border: 3px solid #125b69;
+    border-radius: 10%;
+    margin: 10px;
+}
+
+.icon {
+    width: 200px;
+    height: 200px;
+}
+
+.headIcon {
+    width: 150px;
+    height: 150px;
+}
+
+.selected {
+    outline: 5px solid #125b69;
+    outline-offset: 3px;
+    border: 3px solid #125b69;
+    background-color: #98e0f0;
+}
+
+.unselected {
+    background-color: #98e0f0;
+}
+
+.option:hover {
+    background-color: #98e0f0;
+}
+
+.option:active {
+    outline: 5px solid #125b69;
+    outline-offset: 5px;
+    border: 3px solid #125b69;
+    background-color: #125b69;
+}
+
+.optionSet {
+    width: 1500px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.result {
+    width: 500px;
+    height: 500px;
+}
+
+#brew {
+    width: 720px;
+    height: 720px;
+    background-image: url("puck.png");
+}
+
+#brew:hover {
+    background-image: url("puck2.png");
+}
+
+#animation {
+    display: block; 
+    width: 800px;
+    margin: auto;
+}
+
+#brewAgain {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 25px;
+    color: #125b69;
+    border: 3px solid #125b69;
+    border-radius: 5px;
+}
+
+#brewAgain:hover {
+    outline: 5px solid #125b69;
+    outline-offset: 3px;
+    background-color: #98e0f0;
+}
